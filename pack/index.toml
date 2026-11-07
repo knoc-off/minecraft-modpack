@@ -19,7 +19,7 @@ hash = "2a8ca610474201c4bb3894ecce0a02935db26015e4a9dc7e9c2ff22097733e8d"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "89da713d6dc0fde8292ebc09af95868482e6cd29581fef9f2c23e26f6b634675"
+hash = "5e2dfb34b6f570e86b5ca158bb1be6f1989958f0713aaf5b18941d8f07626471"
 
 [[files]]
 file = "config/supplementaries-common.toml"

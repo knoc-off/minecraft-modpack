@@ -9,7 +9,9 @@
     ],
     "$$pack": {
       "required": true,
-      "force_compatible": true
+      "force_compatible": true,
+      "default_position": "TOP",
+      "fixed_position": true
     }
   }
 }

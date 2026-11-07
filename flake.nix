@@ -195,7 +195,9 @@
     # indexed but `preserve`d, because it is the player's whole settings file:
     # unpreserved, any edit would overwrite it, and dropping it from the index
     # would have packwiz-installer delete it. The json lists each pack under
-    # both its packwiz filename and its sanitized Nix store name.
+    # both its packwiz filename and its sanitized Nix store name. They are
+    # fixed at TOP because vanilla inserts required packs in id order, so
+    # file/* went in first and mod_resources landed above them.
     # Overlays land on fresh instances only -- installPrism's update branch
     # deliberately skips them -- so an existing instance keeps its own options.
     packOverlayPaths = [ "config" "servers.dat" "options.txt" ];
