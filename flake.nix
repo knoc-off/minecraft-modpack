@@ -180,6 +180,14 @@
         '{"type":"minecraft:crafting_shaped","category":"misc","key":{"S":{"tag":"c:plates/brass"}},"pattern":["S S","   ","S S"],"result":{"count":4,"id":"createbigcannons:big_cartridge_sheet"}}'
       override ${mods."create-big-cannons".jar} data/minecraft/recipe/big_cannon_sheet_inexpensive.json \
         '{"type":"minecraft:crafting_shaped","category":"misc","key":{"S":{"tag":"createbigcannons:inexpensive_big_cartridge_sheet"}},"pattern":["S S","   ","S S"],"result":{"count":1,"id":"createbigcannons:big_cartridge_sheet"}}'
+
+      # Pulp -> paper, so bamboo and saplings are paper stock too. The press
+      # already turns pulp into cardboard, so this goes on the rolling mill.
+      # 3 per pulp: 4 cane pressed directly still gives 4, so cane keeps its
+      # edge and only the bulk fermenter's bonus pulp comes out ahead.
+      mkdir -p $out/data/inkwell/recipe/rolling
+      echo '{"type":"createaddition:rolling","ingredients":[{"item":"create:pulp"}],"results":[{"count":3,"id":"minecraft:paper"}]}' \
+        > $out/data/inkwell/recipe/rolling/paper_from_pulp.json
     '';
 
     # config/ defaults and the multiplayer server list, indexed by packwiz
@@ -215,7 +223,9 @@
       motd = "${packMeta.name} server";
     };
 
-    jvmOpts = "-Xms3G -Xmx6G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200";
+    # -UseBASE64Intrinsics: stopgap for CVE-2026-114938 (heap OOB write in the
+    # AVX-512 VBMI Base64 decode intrinsic). Drop once the JDK is >= 25.0.5.1.
+    jvmOpts = "-Xms3G -Xmx6G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:-UseBASE64Intrinsics";
 
     # Served alongside the pack so clients never need github.com either.
     packwizInstallerBootstrap = pkgs.fetchurl {
