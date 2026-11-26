@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "a1f0f39c1ecd937dacdaf4405100ab711cb7086bb45558bd58f75e237ec33ca1"
+hash = "3cdb552cfe109615a760e83c659fd7d13b673910a54a1a1bd056fb7504a3f85d"
 preserve = true
 
 [[files]]
@@ -433,6 +433,11 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "35779b39ddc06059ec483b33de2ecfdc3adb95c0a49e69b6701fb0024827e2f5"
+metafile = true
+
+[[files]]
+file = "mods/give-me-my-flat-world.pw.toml"
+hash = "7a7b302c4c6a2ab9c62bada1e9618fcb46ea40cea9e5bc49f4705952d3a4b76f"
 metafile = true
 
 [[files]]

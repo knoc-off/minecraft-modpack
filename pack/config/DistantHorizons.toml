@@ -11,6 +11,12 @@
 [client.advanced.graphics.culling]
 	overdrawPrevention = 0.4
 
+[common.worldGenerator]
+	# Singleplayer only: no real chunk generation for LODs, just DH's rough
+	# surface estimate. Not part of DH's session config, so LOD requests to a
+	# server are unaffected -- generatorPlan = "DISABLED" would turn those off too.
+	chunkGeneratorMode = "PRE_EXISTING_ONLY"
+
 [common.multiThreading]
 	threadRunTimeRatio = 0.25
 

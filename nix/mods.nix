@@ -1,5 +1,5 @@
 # Auto-generated from packwiz -- do not edit manually.
-# 155 mods, 1 shaderpacks, 2 resourcepacks
+# 156 mods, 1 shaderpacks, 2 resourcepacks
 
 { pkgs }:
 
@@ -961,6 +961,18 @@
       outputHashAlgo = "sha512";
       outputHash = "8dfa5f8c57224a5e34e5098367ea9819ca6dc9c11357cd3062c16da3455c8bd1a483098af7383debc4b9ce8e4d7ab3fdc799b415644eb829da83eb72a7335dfd";
       name = "geckolib-neoforge-1.21.1-4.9.3.jar";
+    };
+  };
+
+  # GIVE ME MY FLAT WORLD!
+  "give-me-my-flat-world" = {
+    side = "client";
+    dest = "mods";
+    jar = pkgs.fetchurl {
+      url = "https://cdn.modrinth.com/data/R5ahLHm9/versions/5PCYwhfI/givememyflatworld-1.0.0.jar";
+      outputHashAlgo = "sha512";
+      outputHash = "e813889e64b6a366870a6f7af139fb5a38872560289b53c927251332eafe72b35b02a58a7ce755084ebf7083b701fee11b9f3ca10e6eb556bd71844cd4cbd547";
+      name = "givememyflatworld-1.0.0.jar";
     };
   };
 
