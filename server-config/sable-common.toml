@@ -1,0 +1,18 @@
+# Sable -- turn off automatic sub-level splitting.
+#
+# Workaround for ships that "re-assemble" on their own and shatter into
+# separate physics objects mid flight:
+# https://github.com/Creators-of-Aeronautics/Simulated-Project/issues/1290
+# The shatter goes through the splitting flood fill
+# (SubLevelHeatMapManager.split), and this flag is the only thing gating it.
+#
+# Cost: a part that is cut off from a ship no longer falls away, it stays
+# rigidly attached to the same sub-level. Bearings, swivels and the physics
+# assembler are unaffected, they assemble explicitly.
+#
+# Kept identical in server-config/ (the live server) and pack/config/
+# (singleplayer). Delete both, plus the flake.nix entry, once #1290 is fixed.
+#
+# Only the changed key is listed, NeoForge fills in the rest with defaults.
+
+sub_level_splitting = false

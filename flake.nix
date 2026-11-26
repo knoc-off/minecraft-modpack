@@ -583,6 +583,14 @@
               name = "supplementaries-common.toml";
             };
 
+            # sub_level_splitting = false, see the file for why. Splitting runs
+            # in ServerSubLevel.tick, so the server's copy is the one that
+            # counts in multiplayer.
+            "config/sable-common.toml" = builtins.path {
+              path = ./server-config/sable-common.toml;
+              name = "sable-common.toml";
+            };
+
             "world/datapacks/no-turtles" = noTurtlesDatapack;
           };
 

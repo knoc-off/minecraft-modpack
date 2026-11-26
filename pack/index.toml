@@ -22,6 +22,10 @@ file = "config/resourcepackoverrides.json"
 hash = "5e2dfb34b6f570e86b5ca158bb1be6f1989958f0713aaf5b18941d8f07626471"
 
 [[files]]
+file = "config/sable-common.toml"
+hash = "c156f0d78f0dda62eeb317db75281170e50bebfdcedd985c9cd8048d9bfb034f"
+
+[[files]]
 file = "config/supplementaries-common.toml"
 hash = "3493a1dd83ff074960ee40c935ba2c5c916665a057dc1b5faa51aad1c38486f1"
 
